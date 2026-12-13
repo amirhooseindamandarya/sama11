@@ -1,0 +1,144 @@
+/* تنظیمات عمومی */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary: #2563eb;
+    --secondary: #1e293b;
+    --background: #f8fafc;
+    --text: #334155;
+    --white: #ffffff;
+}
+
+body {
+    font-family: Tahoma, Arial, sans-serif;
+    background-color: var(--background);
+    color: var(--text);
+    line-height: 1.8;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* هدر */
+header {
+    background: var(--white);
+    padding: 20px 0;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav ul {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+}
+
+nav a:hover {
+    color: var(--primary);
+}
+
+/* محتوای اصلی */
+main {
+    min-height: 80vh;
+    padding: 60px 0;
+}
+
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.hero h1 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background: var(--primary);
+    color: var(--white);
+    padding: 12px 30px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font: inherit;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #1d4ed8;
+    transform: translateY(-2px);
+}
+
+/* فوتر */
+footer {
+    background: var(--secondary);
+    color: var(--white);
+    text-align: center;
+    padding: 25px;
+}
+
+/* نمایش در موبایل */
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero h1 {
+        font-size: 26px;
+    }
+}
+
+
+
+
+
+
+
+
+
+.product-card{
+    display: inline-block;
+    border: 2px solid gray;
+    border-radius: 10px;
+}
+
+.product-card h4{
+    margin-top: 10px;
+    padding: 10px;
+}
+
+.product-card .price{
+    font-weight: bold;
+    display: inline-block;
+    padding: 10px;
+    margin-bottom: 5px;
+}
